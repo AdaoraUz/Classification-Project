@@ -74,3 +74,4 @@ glm_table_03
 mean(glm_pred_03 == credit_test$default)
 glm_table_03["Yes", "Yes"] / sum(glm_table_03[, "Yes"])
 glm_table_03["No", "No"] / sum(glm_table_03[, "No"])
+
