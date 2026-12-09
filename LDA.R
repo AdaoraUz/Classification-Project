@@ -65,3 +65,4 @@ lda_table_03
 mean(lda_pred_03 == credit_test$default)
 lda_table_03["Yes", "Yes"] / sum(lda_table_03[, "Yes"])
 lda_table_03["No", "No"] / sum(lda_table_03[, "No"])
+
