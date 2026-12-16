@@ -4,7 +4,7 @@
 # reticulate::install_python(version = "3.11")
 # tensorflow::install_tensorflow(version = "2.15", envname = "r-tensorflow", python_version = "3.11")
 # reticulate::virtualenv_install("r-tensorflow", "tf-keras==2.15.*")
-# This line tells R to use that environment. It must come before library(keras).
+# This line tells R to use that environment. 
 reticulate::use_virtualenv("r-tensorflow", required = TRUE)
 
 library(dplyr)
