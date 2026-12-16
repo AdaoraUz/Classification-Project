@@ -44,7 +44,7 @@ tree_sensitivity
 tree_specificity <- tree_table["No", "No"] / sum(tree_table[, "No"])
 tree_specificity
 
-# ---- Pruning with cross-validation ----
+# Pruning with cross-validation 
 # cv.tree() uses cross-validation to find the tree size with the lowest misclassification error. 
 # A smaller (pruned) tree is easier to interpret and less likely to overfit.
 
@@ -59,7 +59,7 @@ plot(cv_tree$size, cv_tree$dev, type = "b")
 plot(cv_tree$k, cv_tree$dev, type = "b")
 par(mfrow = c(1, 1))
 
-pruned_tree <- prune.misclass(tree_fit, best = 4)
+pruned_tree <- prune.misclass(tree_fit, best = 2)
 
 plot(pruned_tree)
 text(pruned_tree, pretty = 0)
