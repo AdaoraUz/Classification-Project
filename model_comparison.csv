@@ -1,0 +1,12 @@
+"model","threshold","accuracy","sensitivity","specificity"
+"Logistic regression",0.5,80.9,22.5,97.7
+"Logistic regression",0.3,80.1,46.5,89.7
+"LDA",0.5,81,24.5,97.2
+"LDA",0.3,80.1,44.9,90.2
+"Classification tree (pruned)",0.5,81.8,32,96.1
+"Classification tree (pruned)",0.3,81.8,32,96.1
+"Classification tree (full)",0.3,80.8,46.5,90.6
+"Neural network",0.5,82,32.5,96.1
+"Neural network",0.3,79.5,52.5,87.3
+"Random forest",0.5,81.8,36.5,94.7
+"Random forest",0.3,77.7,55.4,84.1
