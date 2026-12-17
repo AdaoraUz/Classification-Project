@@ -88,3 +88,4 @@ nn_table_03
 mean(nn_pred_03 == y_test)
 nn_table_03["Yes", "Yes"] / sum(nn_table_03[, "Yes"])
 nn_table_03["No", "No"] / sum(nn_table_03[, "No"])
+

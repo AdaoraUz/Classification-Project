@@ -80,3 +80,4 @@ round(cor(credit %>% select(starts_with("BILL_AMT"))), 2)
 
 # Correlation of each variable with default - shows which single variables relate most to default
 round(cor(credit)[, "default"], 3)
+
